@@ -1,0 +1,19 @@
+# Build results
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+# Visual Studio
+.vs/
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+
+# Windows
+Thumbs.db
+desktop.ini
+
